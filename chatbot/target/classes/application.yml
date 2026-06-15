@@ -1,0 +1,26 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: university-chatbot
+  jackson:
+    default-property-inclusion: non_null
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+
+logging:
+  level:
+    root: INFO
+    com.example.universitychatbot: INFO
+
+app:
+  external:
+    university:
+      base-url: http://localhost:8081
+    ai:
+      base-url: http://localhost:3333
